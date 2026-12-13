@@ -1,0 +1,31 @@
+# Compiled Java class files and archives
+*.class
+*.jar
+*.war
+*.ear
+bin/
+out/
+target/
+build/
+
+# Eclipse IDE files
+.metadata/
+.settings/
+*.tmp
+*.bak
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code & OS generated files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+hs_err_pid*
